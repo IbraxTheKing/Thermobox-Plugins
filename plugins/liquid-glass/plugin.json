@@ -1,0 +1,13 @@
+{
+  "id": "ax.ibr.liquid-glass",
+  "name": "Liquid Glass (premier site)",
+  "version": "1.0.0",
+  "description": "Le tout premier site de Thermobox, celui de septembre 2026 avant la 26.10 : dégradé bleu aux halos lumineux, barre de menu en verre qui flotte, cartes en verre très arrondies, texte blanc, grandes températures fines, consignes en orange.",
+  "author": "ThermoBox",
+  "minClient": "26.12.3-beta.1",
+  "main": "main.js",
+  "theme": "theme.css",
+  "icon": "icon.png",
+  "permissions": ["ui.theme"],
+  "categories": ["theme"]
+}

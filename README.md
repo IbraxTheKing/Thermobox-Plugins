@@ -10,6 +10,9 @@ Le client lit `index.json` à
 | Plugin | Ce qu'il fait | Catégories | Systèmes | Permissions |
 | --- | --- | --- | --- | --- |
 | **Thermobox classique (JSF)** | La toute première interface de Thermobox, celle du client JSF : barre de menu en haut, cartes blanches, boutons bleus, grandes températures | Thème | Tous | `ui.theme` |
+| **Liquid Glass (premier site)** | Le tout premier site de Thermobox (septembre 2026, avant la 26.10) : dégradé bleu aux halos, barre de menu en verre flottante, cartes en verre, texte blanc, consignes en orange | Thème | Tous | `ui.theme` |
+| **Mode Pro ou Maison** | Choisir sur cet appareil le mode Pro ou Maison, quel que soit celui du serveur (suivre le serveur, toujours Maison, toujours Pro) | Personnalisation | Tous | `ui.mode`, `ui.panels` |
+| **Onglets** | Plusieurs pages à la fois dans des onglets : Ctrl+clic ou clic du milieu, Ctrl+T, Ctrl+W, Ctrl+Tab, Ctrl+1…9, onglets à glisser, retrouvés au démarrage | Fonctionnalité | Tous | `ui.tabs`, `ui.panels` |
 | **Barre de menu** | La navigation dans une barre de menu en haut, sans logo, style épuré : cartes blanches, accent bleu, températures sobres | Thème | Tous | `ui.theme` |
 | **Couleurs sur mesure** | Toutes les couleurs à votre goût, en clair et en sombre (accentuation, fond, cartes, barres, textes, états des pièces), avec des palettes prêtes | Thème, Personnalisation | Tous | `ui.theme`, `ui.panels` |
 | **Vue simplifiée** | L'interface en plus simple : grand affichage, sans courbes, annonces ni décorations, pièces sans détails, navigation réduite ; chaque option se règle à part | Personnalisation, Accessibilité | Tous | `ui.theme`, `ui.panels` |
@@ -25,9 +28,10 @@ uniquement », « macOS uniquement »… ; sur les autres systèmes il ne s'inst
 
 Le client filtre la liste par catégorie (`"categories"` dans `plugin.json` : `theme`, `feature`,
 `customization`, `accessibility`), par mots et par système. Les plugins demandent au moins le client
-26.12.3-beta.1 (premier avec les plugins), ceux réservés à un système 26.12.3-beta.2.
+26.12.3-beta.1 (premier avec les plugins), ceux réservés à un système 26.12.3-beta.2, « Mode Pro
+ou Maison » et « Onglets » 26.12.3-beta.3 (permissions `ui.mode` et `ui.tabs`).
 
-Les réglages de « Couleurs sur mesure » et « Vue simplifiée » sont dans Plugins › Installés, sous
+Les réglages de « Couleurs sur mesure », « Vue simplifiée », « Mode Pro ou Maison » et « Onglets » sont dans Plugins › Installés, sous
 leur carte.
 
 ## Contenu
