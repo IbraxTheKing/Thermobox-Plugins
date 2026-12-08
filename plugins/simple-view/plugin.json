@@ -1,11 +1,18 @@
 {
   "id": "ax.ibr.simple-view",
   "name": "Vue simplifiée",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Toute l'interface en plus simple : l'essentiel en grand, sans courbes, annonces ni décorations, une navigation réduite si vous le souhaitez. Chaque simplification se règle à part.",
   "author": "ThermoBox",
-  "minClient": "26.12.3",
+  "minClient": "26.12.3-beta.1",
   "main": "main.js",
   "icon": "icon.png",
-  "permissions": ["ui.theme", "ui.panels"]
+  "permissions": [
+    "ui.theme",
+    "ui.panels"
+  ],
+  "categories": [
+    "customization",
+    "accessibility"
+  ]
 }

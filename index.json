@@ -4,62 +4,83 @@
     {
       "id": "ax.ibr.colors",
       "name": "Couleurs sur mesure",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Toutes les couleurs de l'application à votre goût, en clair et en sombre : accentuation, fond, cartes, barres, textes et états des pièces. Des palettes prêtes à l'emploi pour commencer.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.colors-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.colors-1.0.1.png",
+      "minClient": "26.12.3-beta.1",
       "permissions": [
         "ui.theme",
         "ui.panels"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.colors-1.0.0.tbplugin",
-      "sha256": "7c5d020ccf76fb102d63f188f76072a1205531aa197f5a55a88709ce21a8a84c"
+      "categories": [
+        "theme",
+        "customization"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.colors-1.0.1.tbplugin",
+      "sha256": "38cae2b08a2205a1a8bcc04430c55a14b0c5908486a54c601263bf0241f79e0b"
     },
     {
       "id": "ax.ibr.compact",
       "name": "Compact",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Plus d'informations à l'écran : marges, espacements et cartes resserrés, pour les petits écrans ou ceux qui suivent beaucoup de pièces.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compact-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compact-1.0.1.png",
+      "minClient": "26.12.3-beta.1",
       "permissions": [
         "ui.theme"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compact-1.0.0.tbplugin",
-      "sha256": "2e02c199be27c94e9929b2018f3c50bb515a0b1710ca958e2d2157c53b6087bb"
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compact-1.0.1.tbplugin",
+      "sha256": "2607d811f29ab9e332d71ee773b27c000df06144770a8d2703159f09434080d2"
     },
     {
       "id": "ax.ibr.graphite",
       "name": "Graphite (macOS)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "L'accentuation Graphite de macOS : boutons, sélections et commandes en gris, comme avec Réglages Système › Apparence › Graphite. Fait pour macOS uniquement.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.graphite-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.graphite-1.0.1.png",
+      "minClient": "26.12.3-beta.2",
       "permissions": [
         "ui.theme"
       ],
       "platforms": [
         "macos"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.graphite-1.0.0.tbplugin",
-      "sha256": "857e280cdc518fc904822968ced0aa557828f31bbe5e56c8d2aa148f956265fc"
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.graphite-1.0.1.tbplugin",
+      "sha256": "034b543c940559c8c6d43f1aba9ffb89ce04ce44933b37ef2f2dc6688efd35de"
     },
     {
       "id": "ax.ibr.jsf-classic",
       "name": "Thermobox classique (JSF)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "La toute première interface de Thermobox, celle du client JSF : barre de menu en haut, cartes blanches, boutons bleus, grandes températures.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.jsf-classic-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.jsf-classic-1.0.1.png",
+      "minClient": "26.12.3-beta.1",
       "permissions": [
         "ui.theme"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.jsf-classic-1.0.0.tbplugin",
-      "sha256": "853b6058c44db36c03d269b6497a4343b99258268b191d92d7030e196ddab511"
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.jsf-classic-1.0.1.tbplugin",
+      "sha256": "15a3c90ec62333cae276bb68a34bbaf949cd9bec13b1db944fed227639f891cd"
+    },
+    {
+      "id": "ax.ibr.menubar",
+      "name": "Barre de menu",
+      "version": "1.0.0",
+      "description": "La navigation dans une barre de menu en haut de la fenêtre, sans logo, avec un style épuré : fond gris clair, cartes blanches, accent bleu, températures sobres.",
+      "author": "ThermoBox",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.menubar-1.0.0.png",
+      "minClient": "26.12.3-beta.1",
+      "permissions": [
+        "ui.theme"
+      ],
+      "categories": [
+        "theme"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.menubar-1.0.0.tbplugin",
+      "sha256": "f974902d001a1dec030d831db52062fe2e236187d5151d30f113fed4d8f3e611"
     },
     {
       "id": "ax.ibr.example.ocean-theme",
@@ -76,17 +97,21 @@
     {
       "id": "ax.ibr.simple-view",
       "name": "Vue simplifiée",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Toute l'interface en plus simple : l'essentiel en grand, sans courbes, annonces ni décorations, une navigation réduite si vous le souhaitez. Chaque simplification se règle à part.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.simple-view-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.simple-view-1.0.1.png",
+      "minClient": "26.12.3-beta.1",
       "permissions": [
         "ui.theme",
         "ui.panels"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.simple-view-1.0.0.tbplugin",
-      "sha256": "c91a8642d4edf6c43decbc5031f6ce2b35b77cffb7a8b0a5c658a7b00fd944f2"
+      "categories": [
+        "customization",
+        "accessibility"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.simple-view-1.0.1.tbplugin",
+      "sha256": "31065226d6a7a2841ec6406717940c507852946760726d958cd420d9e6ee6e86"
     },
     {
       "id": "ax.ibr.example.summary",
@@ -106,36 +131,36 @@
     {
       "id": "ax.ibr.windows10",
       "name": "Windows 10",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "L'application comme sous Windows 10 : coins carrés, surfaces unies sans Mica, accent bleu Windows, navigation à liseré. Fait pour Windows uniquement.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.windows10-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.windows10-1.0.1.png",
+      "minClient": "26.12.3-beta.2",
       "permissions": [
         "ui.theme"
       ],
       "platforms": [
         "windows"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.windows10-1.0.0.tbplugin",
-      "sha256": "73f9c9a46034dd60a41d96f426611e89ae4f9b2eb0317de30c7c43655ec47bfe"
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.windows10-1.0.1.tbplugin",
+      "sha256": "f7c4ffe0330579e04c241bd5689b912d058e1e49ea3fa5cc4775ed401616c669"
     },
     {
       "id": "ax.ibr.yaru",
       "name": "Yaru (Ubuntu)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Les couleurs et la police d'Ubuntu : accent orange, gris chauds de Yaru, police Ubuntu quand elle est installée. Fait pour Linux uniquement.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.yaru-1.0.0.png",
-      "minClient": "26.12.3",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.yaru-1.0.1.png",
+      "minClient": "26.12.3-beta.2",
       "permissions": [
         "ui.theme"
       ],
       "platforms": [
         "linux"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.yaru-1.0.0.tbplugin",
-      "sha256": "46eca86ac72190dcf068abaf0a8e38f18fd7368f893b5f7529988883af754539"
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.yaru-1.0.1.tbplugin",
+      "sha256": "0c942b08fed1c46537eb1e5cce8afd20611dcd1cd77af7789c2a8d8fa1b413e4"
     }
   ]
 }

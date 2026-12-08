@@ -1,0 +1,17 @@
+{
+  "id": "ax.ibr.menubar",
+  "name": "Barre de menu",
+  "version": "1.0.0",
+  "description": "La navigation dans une barre de menu en haut de la fenêtre, sans logo, avec un style épuré : fond gris clair, cartes blanches, accent bleu, températures sobres.",
+  "author": "ThermoBox",
+  "minClient": "26.12.3-beta.1",
+  "main": "main.js",
+  "theme": "theme.css",
+  "icon": "icon.png",
+  "permissions": [
+    "ui.theme"
+  ],
+  "categories": [
+    "theme"
+  ]
+}
