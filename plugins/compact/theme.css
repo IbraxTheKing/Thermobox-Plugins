@@ -1,0 +1,11 @@
+/*
+ * Compact : tout resserré, sur Windows, macOS et Linux. Le contenu des pages un peu plus petit,
+ * les barres et la navigation inchangées (elles suivent les règles de chaque système).
+ */
+:root:root:root:root body .tb-main { zoom: .9; }
+:root:root:root:root body :is(.tb-room-tiles, .tb-cells) { gap: 10px !important; }
+:root:root:root:root body .tb-section { margin-top: 18px !important; }
+:root:root:root:root body .tb-section-title { margin-bottom: 8px !important; }
+:root:root:root:root body .tb-page-head { margin-bottom: 12px !important; }
+:root:root:root:root body .tb-card { padding: 12px 14px !important; }
+:root:root:root:root body .tb-banner { padding-top: 8px !important; padding-bottom: 8px !important; }

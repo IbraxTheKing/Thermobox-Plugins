@@ -1,0 +1,12 @@
+{
+  "id": "ax.ibr.jsf-classic",
+  "name": "Thermobox classique (JSF)",
+  "version": "1.0.0",
+  "description": "La toute première interface de Thermobox, celle du client JSF : barre de menu en haut, cartes blanches, boutons bleus, grandes températures.",
+  "author": "ThermoBox",
+  "minClient": "26.12.3",
+  "main": "main.js",
+  "theme": "theme.css",
+  "icon": "icon.png",
+  "permissions": ["ui.theme"]
+}

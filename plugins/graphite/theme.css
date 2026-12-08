@@ -1,0 +1,26 @@
+/*
+ * Graphite (macOS) : l'accentuation grise de macOS. macOS uniquement.
+ */
+:root[data-desktop="macos"]:not([data-theme="dark"]) {
+    --md-primary: #8c8c91 !important;
+    --md-on-primary: #ffffff !important;
+    --md-primary-container: #e3e3e8 !important;
+    --md-on-primary-container: #3a3a3c !important;
+    --md-secondary-container: #e3e3e8 !important;
+    --tb-series-1: #6e6e73 !important;
+    --mac-focus: rgb(140 140 145 / .5) !important;
+    --mac-row-on: #dcdce0 !important;
+}
+:root[data-desktop="macos"][data-theme="dark"] {
+    --md-primary: #a1a1a6 !important;
+    --md-on-primary: #1c1c1e !important;
+    --md-primary-container: #3a3a3c !important;
+    --md-on-primary-container: #e5e5ea !important;
+    --md-secondary-container: #3a3a3c !important;
+    --tb-series-1: #a1a1a6 !important;
+    --mac-focus: rgb(161 161 166 / .5) !important;
+    --mac-row-on: #464649 !important;
+}
+:root:root:root:root[data-desktop="macos"] body input:is([type="checkbox"], [type="radio"]) { accent-color: var(--md-primary); }
+:root:root:root:root[data-desktop="macos"] body :is(a:not(.tb-btn):not(.tb-dest), .tb-link) { color: inherit; text-decoration: underline; text-decoration-color: var(--md-primary); }
+:root:root:root:root[data-desktop="macos"] body .tb-dest.tb-dest-on .tb-dest-icon { color: var(--md-on-surface) !important; }

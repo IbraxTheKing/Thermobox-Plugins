@@ -1,0 +1,75 @@
+/*
+ * Windows 10 : coins carrés, surfaces unies (pas de Mica ni d'acrylique), accent #0078d7,
+ * la page sélectionnée marquée d'un liseré à gauche. Windows uniquement.
+ */
+:root[data-desktop="windows"], :root[data-desktop="windows"][data-theme="dark"] {
+    --tb-shape-xs: 0px !important;
+    --tb-shape-sm: 0px !important;
+    --tb-shape-md: 2px !important;
+    --tb-shape-lg: 2px !important;
+    --tb-shape-xl: 2px !important;
+    --tb-shape-xxl: 2px !important;
+    --tb-font: "Segoe UI", system-ui, sans-serif !important;
+    --tb-font-figures: "Segoe UI", system-ui, sans-serif !important;
+    --tb-figure-weight: 300 !important;
+}
+:root[data-desktop="windows"]:not([data-theme="dark"]) {
+    --md-primary: #0078d7 !important;
+    --md-on-primary: #ffffff !important;
+    --md-primary-container: #cce4f7 !important;
+    --md-on-primary-container: #003e73 !important;
+    --tb-background: #f2f2f2 !important;
+    --tb-tint-base: #f2f2f2 !important;
+    --tb-tint-page: #f2f2f2 !important;
+    --tb-glass: #ffffff !important;
+    --tb-glass-solid: #ffffff !important;
+    --tb-glass-hover: #f7f7f7 !important;
+    --tb-tile: #ffffff !important;
+    --tb-field: #ffffff !important;
+    --wf-layer: #ffffff !important;
+    --wf-control: #ffffff !important;
+    --wf-stroke: #cccccc !important;
+    --wf-stroke-bottom: #999999 !important;
+}
+:root[data-desktop="windows"][data-theme="dark"] {
+    --md-primary: #3a96dd !important;
+    --md-on-primary: #ffffff !important;
+    --md-primary-container: #0b3a5e !important;
+    --md-on-primary-container: #cce4f7 !important;
+    --tb-background: #1f1f1f !important;
+    --tb-tint-base: #1f1f1f !important;
+    --tb-tint-page: #1f1f1f !important;
+    --tb-glass: #2b2b2b !important;
+    --tb-glass-solid: #2b2b2b !important;
+    --tb-glass-hover: #333333 !important;
+    --tb-tile: #2b2b2b !important;
+    --tb-field: #1f1f1f !important;
+    --wf-layer: #2b2b2b !important;
+    --wf-control: #333333 !important;
+    --wf-stroke: #555555 !important;
+    --wf-stroke-bottom: #777777 !important;
+}
+
+/* No Mica: the window in one colour */
+:root:root:root:root[data-desktop="windows"] body, :root:root:root:root[data-desktop="windows"] body.tb-app { background: var(--tb-background) !important; }
+:root:root:root:root[data-desktop="windows"] .tb-background-page { display: none !important; }
+
+/* Square corners everywhere, but the round things of Windows 10 (pictures of the accounts, switches, radios) */
+:root:root:root:root[data-desktop="windows"] body *:not(.tb-avatar):not(.tb-avatar *):not([role="switch"]):not([role="switch"] *):not(.tb-switch):not(.tb-switch *):not(input[type="radio"]):not(.tb-dest-badge):not(.tb-dot):not(.pi) {
+    border-radius: 0 !important;
+}
+:root:root:root:root[data-desktop="windows"] body :is(.tb-card, .tb-panel, .tb-room-tile, .tb-cell, .tb-banner, .tb-sheet, .tb-menu) { border-radius: 2px !important; box-shadow: 0 0 0 1px var(--wf-stroke) !important; }
+
+/* The page shown: a line of the accent on the left (Windows 10 navigation), its text in bold */
+:root:root:root:root[data-desktop="windows"] body .tb-dest.tb-dest-on { background: var(--wf-subtle-hover) !important; font-weight: 600 !important; }
+:root:root:root:root[data-desktop="windows"] body .tb-dest.tb-dest-on::before {
+    content: "" !important;
+    top: 8px !important; bottom: 8px !important; left: 0 !important; right: auto !important;
+    width: 4px !important; height: auto !important; margin: 0 !important;
+    border-radius: 0 !important;
+    background: var(--md-primary) !important;
+}
+/* Buttons: flat, a border when hovered */
+:root:root:root:root[data-desktop="windows"] body .tb-btn:not(.tb-flat):not(.tb-tonal) { box-shadow: none !important; }
+:root:root:root:root[data-desktop="windows"] body .tb-btn.tb-tonal { background: var(--md-surface-container-high) !important; box-shadow: none !important; border: 2px solid transparent !important; }
+:root:root:root:root[data-desktop="windows"] body .tb-btn.tb-tonal:hover { border-color: var(--md-outline) !important; }
