@@ -1,0 +1,43 @@
+/*
+ * Yaru (Ubuntu) : accent orange #e95420, gris chauds, police Ubuntu. Linux uniquement.
+ */
+:root[data-desktop="linux"], :root[data-desktop="linux"][data-theme="dark"] {
+    --tb-font: Ubuntu, "Ubuntu Sans", Cantarell, system-ui, sans-serif !important;
+    --tb-font-figures: Ubuntu, "Ubuntu Sans", Cantarell, system-ui, sans-serif !important;
+    --md-primary: #e95420 !important;
+    --md-on-primary: #ffffff !important;
+    --tb-series-1: #e95420 !important;
+}
+:root[data-desktop="linux"]:not([data-theme="dark"]) {
+    --md-primary-container: #fbdccf !important;
+    --md-on-primary-container: #7a2a0c !important;
+    --lx-window: #fafafa !important;
+    --lx-view: #ffffff !important;
+    --lx-header: #ebebeb !important;
+    --lx-sidebar: #f0f0f0 !important;
+    --lx-card: #ffffff !important;
+    --lx-fg: #3d3d3d !important;
+    --lx-dim: #707070 !important;
+    --md-on-surface: #3d3d3d !important;
+    --md-on-surface-variant: #707070 !important;
+    --tb-background: #fafafa !important;
+}
+:root[data-desktop="linux"][data-theme="dark"] {
+    --md-primary-container: #5a2412 !important;
+    --md-on-primary-container: #fbdccf !important;
+    --lx-window: #2c2c2c !important;
+    --lx-view: #262626 !important;
+    --lx-header: #303030 !important;
+    --lx-sidebar: #282828 !important;
+    --lx-card: #353535 !important;
+    --lx-fg: #f7f7f7 !important;
+    --lx-dim: #b5b5b5 !important;
+    --md-on-surface: #f7f7f7 !important;
+    --md-on-surface-variant: #b5b5b5 !important;
+    --tb-background: #2c2c2c !important;
+}
+/* The page shown in the side bar: orange, as Yaru selects */
+:root:root:root:root[data-desktop="linux"] body .tb-dest.tb-dest-on { background: color-mix(in srgb, #e95420 14%, transparent) !important; color: inherit !important; }
+:root:root:root:root[data-desktop="linux"] body .tb-dest.tb-dest-on .tb-dest-icon { color: #e95420 !important; }
+/* Switches and checks in orange */
+:root:root:root:root[data-desktop="linux"] body input:is([type="checkbox"], [type="radio"]) { accent-color: #e95420; }

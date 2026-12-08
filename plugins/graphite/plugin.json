@@ -1,0 +1,13 @@
+{
+  "id": "ax.ibr.graphite",
+  "name": "Graphite (macOS)",
+  "version": "1.0.0",
+  "description": "L'accentuation Graphite de macOS : boutons, sélections et commandes en gris, comme avec Réglages Système › Apparence › Graphite. Fait pour macOS uniquement.",
+  "author": "ThermoBox",
+  "minClient": "26.12.3",
+  "main": "main.js",
+  "theme": "theme.css",
+  "icon": "icon.png",
+  "permissions": ["ui.theme"],
+  "platforms": ["macos"]
+}
