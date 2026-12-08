@@ -66,6 +66,23 @@
       "sha256": "15a3c90ec62333cae276bb68a34bbaf949cd9bec13b1db944fed227639f891cd"
     },
     {
+      "id": "ax.ibr.liquid-glass",
+      "name": "Liquid Glass (premier site)",
+      "version": "1.0.0",
+      "description": "Le tout premier site de Thermobox, celui de septembre 2026 avant la 26.10 : dégradé bleu aux halos lumineux, barre de menu en verre qui flotte, cartes en verre très arrondies, texte blanc, grandes températures fines, consignes en orange.",
+      "author": "ThermoBox",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.liquid-glass-1.0.0.png",
+      "minClient": "26.12.3-beta.1",
+      "permissions": [
+        "ui.theme"
+      ],
+      "categories": [
+        "theme"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.liquid-glass-1.0.0.tbplugin",
+      "sha256": "fe3bc8c0ce4da224d323f0f11679ff04fb3dce03772c6141473ef47c72b0ba43"
+    },
+    {
       "id": "ax.ibr.menubar",
       "name": "Barre de menu",
       "version": "1.0.0",
@@ -81,6 +98,24 @@
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.menubar-1.0.0.tbplugin",
       "sha256": "f974902d001a1dec030d831db52062fe2e236187d5151d30f113fed4d8f3e611"
+    },
+    {
+      "id": "ax.ibr.mode",
+      "name": "Mode Pro ou Maison",
+      "version": "1.0.0",
+      "description": "Choisissez sur cet appareil le mode Pro ou le mode Maison, quel que soit celui que l'administrateur a choisi pour le serveur. Les autres appareils et les autres utilisateurs ne changent pas.",
+      "author": "ThermoBox",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.mode-1.0.0.png",
+      "minClient": "26.12.3-beta.3",
+      "permissions": [
+        "ui.mode",
+        "ui.panels"
+      ],
+      "categories": [
+        "customization"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.mode-1.0.0.tbplugin",
+      "sha256": "41d0c12b4b4ca88759067a712806c30a0692538b5cf3fdd19e48858e87d43345"
     },
     {
       "id": "ax.ibr.example.ocean-theme",
@@ -127,6 +162,24 @@
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-1.0.0.tbplugin",
       "sha256": "ca14daf5b8f2bf9ceafc22211a60e9b6765e0bc27c7e924483bcea8d8a390cdb"
+    },
+    {
+      "id": "ax.ibr.tabs",
+      "name": "Onglets",
+      "version": "1.0.0",
+      "description": "Plusieurs pages ouvertes à la fois, dans des onglets comme un navigateur : Ctrl+clic ou clic du milieu pour ouvrir une salle dans un nouvel onglet, Ctrl+T, Ctrl+W, Ctrl+Tab, onglets à glisser pour les réordonner, retrouvés au prochain démarrage.",
+      "author": "ThermoBox",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.tabs-1.0.0.png",
+      "minClient": "26.12.3-beta.3",
+      "permissions": [
+        "ui.tabs",
+        "ui.panels"
+      ],
+      "categories": [
+        "feature"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.tabs-1.0.0.tbplugin",
+      "sha256": "2bac995dcd68b5cafebb50fb32f8bd1e1ede162d1220875fed4358c5f7cdcadf"
     },
     {
       "id": "ax.ibr.windows10",

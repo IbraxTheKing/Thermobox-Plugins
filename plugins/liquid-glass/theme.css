@@ -1,0 +1,354 @@
+/*
+ * Liquid Glass : le premier site de Thermobox (client JSF de septembre 2026, avant la 26.10).
+ * Dégradé bleu avec halos lumineux, barre de menu en verre qui flotte en haut, cartes en verre
+ * très arrondies, texte blanc, grandes températures fines, consignes en orange, boutons en pilule,
+ * sélection en cyan. Le même en clair et en sombre. Windows, macOS et Linux.
+ *
+ * Un seul fichier (thème, permission ui.theme) : pas d'url() vers Internet, pas d'@import.
+ */
+
+:root, :root[data-theme="dark"] {
+    color-scheme: dark;
+    --lg-text: rgba(255, 255, 255, .96);
+    --lg-soft: rgba(255, 255, 255, .76);
+    --lg-muted: rgba(255, 255, 255, .56);
+    --lg-cyan: #8cecf2;
+    --lg-cyan-deep: #54d8e5;
+    --lg-orange: #ffd36a;
+    --lg-green: #71e6aa;
+    --lg-red: #ff8d91;
+    --lg-glass: rgba(255, 255, 255, .075);
+    --lg-glass-hover: rgba(255, 255, 255, .105);
+    --lg-border: rgba(255, 255, 255, .17);
+    --lg-overlay: rgba(11, 31, 55, .86);
+    --lg-blur: blur(16px) saturate(125%);
+    --lg-edge: inset 0 1px 0 rgba(255, 255, 255, .38), inset 0 -1px 0 rgba(255, 255, 255, .07), inset 0 0 0 1px rgba(255, 255, 255, .055);
+    --lg-shadow: 0 18px 45px -22px rgba(0, 8, 24, .52), 0 5px 16px -10px rgba(0, 8, 24, .25);
+    --lg-bar: 58px;
+    --lg-page: linear-gradient(145deg, #147ab2 0%, #0b4a78 43%, #071a32 100%);
+
+    --md-primary: var(--lg-cyan) !important;
+    --md-on-primary: #04304c !important;
+    --md-primary-container: rgba(140, 236, 242, .18) !important;
+    --md-on-primary-container: var(--lg-cyan) !important;
+    --md-secondary-container: rgba(255, 255, 255, .14) !important;
+    --md-on-secondary-container: var(--lg-text) !important;
+    --md-surface: #0b4a78 !important;
+    --md-surface-container-lowest: rgba(255, 255, 255, .06) !important;
+    --md-surface-container-low: rgba(255, 255, 255, .08) !important;
+    --md-surface-container: rgba(255, 255, 255, .10) !important;
+    --md-surface-container-high: rgba(255, 255, 255, .13) !important;
+    --md-surface-container-highest: rgba(255, 255, 255, .17) !important;
+    --md-on-surface: var(--lg-text) !important;
+    --md-on-surface-variant: var(--lg-muted) !important;
+    --md-outline: rgba(255, 255, 255, .30) !important;
+    --md-outline-variant: var(--lg-border) !important;
+    --md-inverse-surface: #ffffff !important;
+    --md-inverse-on-surface: #0b2a45 !important;
+    --md-error: var(--lg-red) !important;
+    --md-error-container: rgba(255, 141, 145, .18) !important;
+    --md-on-error-container: var(--lg-red) !important;
+    --tb-stable: var(--lg-green) !important;
+    --tb-stable-container: rgba(113, 230, 170, .16) !important;
+    --tb-on-stable-container: var(--lg-green) !important;
+    --tb-heating: var(--lg-orange) !important;
+    --tb-heating-container: rgba(255, 211, 106, .16) !important;
+    --tb-on-heating-container: var(--lg-orange) !important;
+    --tb-hot: var(--lg-red) !important;
+    --tb-hot-container: rgba(255, 141, 145, .16) !important;
+    --tb-on-hot-container: var(--lg-red) !important;
+    --tb-star: var(--lg-orange) !important;
+    --tb-series-1: var(--lg-cyan) !important;
+    --tb-background: #0b4a78 !important;
+    --tb-tint-base: #0b4a78 !important;
+    --tb-tint-page: #0b4a78 !important;
+    --tb-bg: #0b4a78 !important;
+    --tb-glass: linear-gradient(145deg, rgba(255, 255, 255, .095), rgba(255, 255, 255, .045)) !important;
+    --tb-glass-hover: rgba(255, 255, 255, .12) !important;
+    --tb-glass-solid: rgba(20, 74, 120, .92) !important;
+    --tb-glass-line: var(--lg-border) !important;
+    --tb-glass-shadow: var(--lg-edge), var(--lg-shadow) !important;
+    --tb-glass-shadow-hover: var(--lg-edge), var(--lg-shadow) !important;
+    --tb-field: rgba(5, 24, 45, .34) !important;
+    --tb-field-hover: rgba(5, 24, 45, .42) !important;
+    --tb-field-line: var(--lg-border) !important;
+    --tb-tile: rgba(255, 255, 255, .07) !important;
+    --tb-font: "SF Pro Display", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif !important;
+    --tb-font-figures: var(--tb-font) !important;
+    --tb-figure-weight: 200 !important;
+    --tb-title-weight: 700 !important;
+    --tb-shape-xs: 10px !important;
+    --tb-shape-sm: 13px !important;
+    --tb-shape-md: 18px !important;
+    --tb-shape-lg: 26px !important;
+    --tb-shape-xl: 26px !important;
+    --tb-shape-xxl: 26px !important;
+    --tb-raised-1: var(--lg-edge), var(--lg-shadow) !important;
+    --tb-raised-2: var(--lg-edge), var(--lg-shadow) !important;
+    /* The surfaces of each system, as one: glass over the blue */
+    --lx-window: transparent !important;
+    --lx-view: transparent !important;
+    --lx-header: transparent !important;
+    --lx-sidebar: transparent !important;
+    --lx-card: rgba(255, 255, 255, .08) !important;
+    --lx-dialog: var(--lg-overlay) !important;
+    --lx-popover: var(--lg-overlay) !important;
+    --lx-fg: var(--lg-text) !important;
+    --lx-dim: var(--lg-muted) !important;
+    --lx-card-shadow: var(--lg-edge), var(--lg-shadow) !important;
+    --mac-content: transparent !important;
+    --mac-box: rgba(255, 255, 255, .08) !important;
+    --mac-sidebar-paint: transparent !important;
+    --mac-paint: transparent !important;
+    --mac-label: var(--lg-text) !important;
+    --mac-secondary: var(--lg-muted) !important;
+    --mac-menu: var(--lg-overlay) !important;
+    --mac-sheet: var(--lg-overlay) !important;
+    --wf-layer: rgba(255, 255, 255, .08) !important;
+    --wf-control: rgba(255, 255, 255, .10) !important;
+    --wf-text-secondary: var(--lg-muted) !important;
+    --wf-flyout-bg: var(--lg-overlay) !important;
+}
+
+/* ---- The page: the blue gradient, its glowing halos drifting slowly */
+:root:root:root:root body, :root:root:root:root body.tb-app {
+    color: var(--lg-text) !important;
+    font-family: var(--tb-font);
+    font-variant-numeric: tabular-nums;
+    background:
+        radial-gradient(55vmax 45vmax at 4% 2%, rgba(81, 220, 235, .34), transparent 64%),
+        radial-gradient(48vmax 42vmax at 94% 12%, rgba(126, 111, 255, .27), transparent 62%),
+        radial-gradient(65vmax 50vmax at 78% 108%, rgba(23, 132, 218, .34), transparent 64%),
+        var(--lg-page) !important;
+    background-attachment: fixed !important;
+}
+:root:root:root:root body::before, :root:root:root:root body::after {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
+    width: 42vmax;
+    height: 42vmax;
+    border-radius: 50%;
+    filter: blur(85px);
+    opacity: .38;
+}
+:root:root:root:root body::before { top: -14vmax; left: -10vmax; background: radial-gradient(circle, rgba(111, 240, 247, .62), transparent 65%); animation: lg-drift-a 26s ease-in-out infinite alternate; }
+:root:root:root:root body::after { bottom: -18vmax; right: -12vmax; background: radial-gradient(circle, rgba(120, 130, 255, .52), transparent 65%); animation: lg-drift-b 32s ease-in-out infinite alternate; }
+@keyframes lg-drift-a { to { transform: translate(12vmax, 10vmax) scale(1.15); } }
+@keyframes lg-drift-b { to { transform: translate(-14vmax, -8vmax) scale(1.2); } }
+:root[data-motion="off"] body::before, :root[data-motion="off"] body::after { animation: none; }
+:root:root:root:root .tb-background-page, :root:root:root:root .tb-season { display: none !important; }
+:root:root:root:root ::selection { background: rgba(137, 235, 241, .30); color: #fff; }
+
+/* A window wide enough (above 840 px): the floating menu bar on top. Narrower, the navigation bar of
+   the client stays at the bottom, in glass. */
+@media (min-width: 841px) {
+    /* The page under a menu bar, not beside a side bar */
+    :root, :root[data-theme="dark"] { --tb-rail: 0px !important; --wf-pane: 0px !important; }
+
+    /* ---- The menu bar: a floating glass bar, brand | pages | account */
+    :root:root:root:root body .tb-rail {
+        position: fixed !important;
+        inset: calc(var(--tb-chrome-top, 0px) + 12px) max(12px, (100vw - 1200px) / 2) auto max(12px, (100vw - 1200px) / 2) !important;
+        z-index: 60 !important;
+        width: auto !important;
+        height: var(--lg-bar) !important;
+        margin: 0 !important;
+        padding: 0 8px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 6px !important;
+        border: 1px solid var(--lg-border) !important;
+        border-radius: 16px !important;
+        background: linear-gradient(145deg, rgba(255, 255, 255, .20), rgba(255, 255, 255, .06)) !important;
+        box-shadow: var(--lg-edge), var(--lg-shadow) !important;
+        transform: none !important;
+        visibility: visible !important;
+        -webkit-backdrop-filter: var(--lg-blur) !important;
+        backdrop-filter: var(--lg-blur) !important;
+    }
+    /* The brand: the sun, Thermobox */
+    :root:root:root:root body .tb-rail-brand {
+        display: inline-flex !important;
+        align-items: center;
+        gap: 8px;
+        margin: 0 14px 0 10px !important;
+        color: var(--lg-text) !important;
+        font-weight: 700;
+        letter-spacing: -.02em;
+        text-decoration: none;
+    }
+    :root:root:root:root body .tb-rail-brand .tb-logo { display: none !important; }
+    :root:root:root:root body .tb-rail-brand::before { content: ""; font-family: primeicons; font-size: 1.1rem; color: var(--lg-orange); }
+    :root:root:root:root body .tb-rail-brand-name { display: inline !important; font-size: 1.15rem; }
+    :root:root:root:root body :is(.tb-rail-fold, .tb-lens) { display: none !important; }
+    :root:root:root:root body .tb-dests::before { content: none !important; display: none !important; }
+    :root:root:root:root body .tb-dests { flex-direction: row !important; align-items: center !important; gap: 2px !important; padding: 0 !important; }
+    :root:root:root:root body .tb-dest, :root:root:root:root[data-style="panel"] body .tb-dest {
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 8px !important;
+        width: auto !important;
+        height: 40px !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 15px !important;
+        border-radius: 999px !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        color: var(--lg-text) !important;
+        font-size: 15px !important;
+        font-weight: 400 !important;
+    }
+    :root:root:root:root body .tb-dest::before { display: none !important; }
+    :root:root:root:root body .tb-dest:hover { background: var(--lg-glass-hover) !important; }
+    :root:root:root:root body .tb-dest.tb-dest-on { background: rgba(255, 255, 255, .26) !important; box-shadow: var(--lg-edge) !important; color: var(--lg-cyan) !important; font-weight: 600 !important; }
+    :root:root:root:root body .tb-dest-icon { width: auto !important; height: auto !important; background: none !important; box-shadow: none !important; color: inherit !important; }
+    :root:root:root:root body .tb-dest-icon .pi { font-size: 15px !important; }
+    :root:root:root:root body .tb-dest-label { display: inline !important; font-size: 15px !important; }
+    :root:root:root:root body .tb-dest-more { display: none !important; }
+    :root:root:root:root body .tb-rail-end {
+        flex-direction: row !important;
+        align-items: center !important;
+        margin: 0 0 0 auto !important;
+        padding: 0 !important;
+        gap: 6px !important;
+        border: 0 !important;
+    }
+    :root:root:root:root body .tb-rail-actions { display: flex !important; flex-direction: row !important; gap: 4px !important; }
+    :root:root:root:root body .tb-rail-action-label { display: none !important; }
+    :root:root:root:root body .tb-rail-account { width: auto !important; min-height: 0 !important; height: 40px !important; padding: 0 14px 0 8px !important; gap: 8px !important; border-radius: 999px !important; border: 1px solid rgba(255, 255, 255, .27) !important; background: linear-gradient(180deg, rgba(255, 255, 255, .18), rgba(255, 255, 255, .08)) !important; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .34) !important; }
+    :root:root:root:root body .tb-rail-account small, :root:root:root:root body .tb-rail-account-arrow { display: none !important; }
+    :root:root:root:root body .tb-rail-account-text { display: inline !important; }
+    :root:root:root:root body .tb-rail-account strong { font-size: 14px !important; font-weight: 600 !important; color: var(--lg-text) !important; }
+    :root:root:root:root body .tb-rail-account .tb-avatar { width: 24px !important; height: 24px !important; font-size: 11px !important; }
+    :root:root:root:root body .tb-accounts-menu { top: calc(100% + 6px) !important; bottom: auto !important; right: 0 !important; left: auto !important; width: 300px !important; }
+
+    /* The page below the floating bar, centred (1200 px) */
+    :root:root:root:root body.tb-app .tb-main {
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        padding: calc(var(--lg-bar) + 40px) 16px 64px !important;
+    }
+
+    /* The bars of each system: no side pane, nothing to fold */
+    :root:root:root:root :is(.tb-hb-pane, .tb-hb-sidebar-toggle, .tb-mac-sidebar-toggle, .tb-wf-pane-toggle, .tb-titlebar-pane) { display: none !important; }
+    :root:root:root:root body .tb-headerbar, :root:root:root:root body .tb-mac-toolbar { left: 0 !important; background: transparent !important; box-shadow: none !important; border: 0 !important; }
+}
+
+/* Narrow: the bottom bar in glass */
+@media (max-width: 840px) {
+    :root:root:root:root body .tb-rail { background: rgba(11, 49, 82, .72) !important; -webkit-backdrop-filter: var(--lg-blur) !important; backdrop-filter: var(--lg-blur) !important; border-top: 1px solid var(--lg-border) !important; }
+    :root:root:root:root body .tb-dest.tb-dest-on .tb-dest-icon { background: rgba(255, 255, 255, .22) !important; color: var(--lg-cyan) !important; }
+}
+
+/* ---- Glass: cards, panels, tiles */
+:root:root:root:root body :is(.tb-card, .tb-panel, .tb-room-tile, .tb-cell, .tb-pref-group, .tb-stat, .tb-banner) {
+    border: 1px solid var(--lg-border) !important;
+    border-radius: 26px !important;
+    background: linear-gradient(145deg, rgba(255, 255, 255, .095), rgba(255, 255, 255, .045)) !important;
+    box-shadow: var(--lg-edge), var(--lg-shadow) !important;
+    color: var(--lg-text) !important;
+    -webkit-backdrop-filter: var(--lg-blur) !important;
+    backdrop-filter: var(--lg-blur) !important;
+}
+:root:root:root:root body .tb-banner { border-radius: 18px !important; }
+:root:root:root:root body :is(.tb-room-tile, .tb-cell):hover { border-color: rgba(255, 255, 255, .28) !important; transform: translateY(-3px) scale(1.008); }
+:root:root:root:root body :is(.tb-room-tile, .tb-cell) { transition: transform .35s cubic-bezier(.22, 1, .36, 1), border-color .28s ease !important; }
+
+/* ---- The big temperatures: thin, white, glowing; the setpoints in orange */
+:root:root:root:root body :is(.tb-room-tile-t, .tb-cell .tb-figures, .tb-temp-hero, .tb-drill-temp) {
+    color: var(--lg-text) !important;
+    font-weight: 200 !important;
+    letter-spacing: -.05em !important;
+    text-shadow: 0 4px 28px rgba(255, 255, 255, .22);
+}
+:root:root:root:root body :is(.tb-temp-setpoint, .tb-setpoint-value) { color: var(--lg-orange) !important; text-shadow: 0 4px 28px rgba(255, 200, 87, .35); }
+:root:root:root:root body :is(h1, h2, .tb-page-head h1) { color: var(--lg-text) !important; font-weight: 700 !important; letter-spacing: -.035em !important; }
+:root:root:root:root body .tb-muted { color: var(--lg-muted) !important; }
+/* The state of a room in its colour, lightened to read on the blue */
+:root:root:root:root body .tb-room-tile-state b { color: color-mix(in oklab, var(--f, var(--lg-cyan)) 45%, #ffffff) !important; }
+:root:root:root:root body a:not(.tb-btn):not(.tb-dest):not(.tb-rail-brand):not(.tb-sheet-item) { color: var(--lg-cyan); }
+
+/* ---- Buttons: glass pills; the main ones cyan */
+:root:root:root:root body .tb-btn {
+    border-radius: 999px !important;
+    border: 1px solid rgba(255, 255, 255, .27) !important;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .18), rgba(255, 255, 255, .08)) !important;
+    color: var(--lg-text) !important;
+    font-weight: 600 !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .34), 0 7px 22px -12px rgba(0, 8, 24, .65) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+    backdrop-filter: blur(18px) saturate(150%);
+}
+:root:root:root:root body .tb-btn:hover { background: rgba(255, 255, 255, .17) !important; border-color: rgba(255, 255, 255, .36) !important; transform: translateY(-1px); }
+:root:root:root:root body .tb-btn:active { transform: scale(.965); }
+:root:root:root:root body .tb-btn:not(.tb-tonal):not(.tb-flat):not(.tb-text-btn):not(.tb-danger) {
+    background: linear-gradient(180deg, #a4f7fb, var(--lg-cyan-deep)) !important;
+    border-color: rgba(255, 255, 255, .5) !important;
+    color: #04304c !important;
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .8), 0 4px 14px -4px rgba(47, 201, 221, .7) !important;
+}
+:root:root:root:root body .tb-btn:is(.tb-flat, .tb-text-btn) { background: transparent !important; border-color: transparent !important; box-shadow: none !important; }
+:root:root:root:root body .tb-btn:is(.tb-flat, .tb-text-btn):hover { background: var(--lg-glass-hover) !important; }
+:root:root:root:root body .tb-btn.tb-danger { background: linear-gradient(145deg, rgba(255, 122, 122, .35), rgba(255, 122, 122, .14)) !important; border-color: rgba(255, 122, 122, .6) !important; color: #ffe0e0 !important; }
+:root:root:root:root body .tb-icon-btn { color: var(--lg-text) !important; border-radius: 999px !important; }
+
+/* ---- Fields */
+:root:root:root:root body :is(.tb-input, .tb-select, textarea.tb-input) {
+    border: 1px solid var(--lg-border) !important;
+    border-radius: 13px !important;
+    background: rgba(5, 24, 45, .34) !important;
+    color: var(--lg-text) !important;
+    box-shadow: inset 0 1px 4px rgba(0, 8, 24, .22), inset 0 1px 0 rgba(255, 255, 255, .09) !important;
+}
+:root:root:root:root body :is(.tb-input, .tb-select)::placeholder { color: rgba(255, 255, 255, .42); }
+:root:root:root:root body :is(.tb-input, .tb-select):focus { border-color: rgba(140, 236, 242, .6) !important; box-shadow: 0 0 0 4px rgba(111, 240, 247, .25) !important; outline: 0 !important; }
+
+/* ---- Segmented: a track of glass, the choice in cyan */
+:root:root:root:root body .tb-segmented {
+    border-radius: 999px !important;
+    padding: 4px !important;
+    background: rgba(255, 255, 255, .055) !important;
+    border: 1px solid var(--lg-border) !important;
+    box-shadow: inset 0 2px 6px rgba(2, 14, 34, .25) !important;
+}
+:root:root:root:root body .tb-segmented > button { border-radius: 999px !important; background: transparent !important; color: var(--lg-soft) !important; border: 0 !important; box-shadow: none !important; }
+:root:root:root:root body .tb-segmented > button.tb-seg-on {
+    background: linear-gradient(180deg, #a4f7fb, var(--lg-cyan-deep)) !important;
+    color: #04304c !important;
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, .8), 0 4px 14px -4px rgba(47, 201, 221, .7) !important;
+}
+
+/* ---- Tags: glass chips with a glowing dot */
+:root:root:root:root body .tb-tag { border-radius: 999px !important; font-weight: 600 !important; letter-spacing: .02em; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25) !important; }
+:root:root:root:root body .tb-tag-success { background: rgba(88, 227, 154, .16) !important; color: var(--lg-green) !important; border: 1px solid rgba(88, 227, 154, .45) !important; }
+:root:root:root:root body .tb-tag-warning { background: rgba(255, 200, 87, .16) !important; color: var(--lg-orange) !important; border: 1px solid rgba(255, 200, 87, .45) !important; }
+:root:root:root:root body .tb-tag-danger { background: rgba(255, 122, 122, .16) !important; color: var(--lg-red) !important; border: 1px solid rgba(255, 122, 122, .45) !important; }
+:root:root:root:root body .tb-tag-info { background: rgba(111, 240, 247, .14) !important; color: var(--lg-cyan) !important; border: 1px solid rgba(111, 240, 247, .4) !important; }
+
+/* ---- Dialogs, menus, messages: deep blue glass */
+:root:root:root:root body .tb-dialog {
+    background: linear-gradient(145deg, rgba(74, 137, 174, .55), rgba(8, 31, 57, .86)) !important;
+    border: 1px solid var(--lg-border) !important;
+    border-radius: 26px !important;
+    box-shadow: var(--lg-edge), 0 40px 90px -10px rgba(2, 10, 26, .7) !important;
+    color: var(--lg-text) !important;
+    -webkit-backdrop-filter: blur(34px) saturate(180%) !important;
+    backdrop-filter: blur(34px) saturate(180%) !important;
+}
+:root:root:root:root body .tb-scrim { background: rgba(2, 12, 30, .55) !important; }
+:root:root:root:root body :is(.tb-toast, .tb-accounts-menu) {
+    background: var(--lg-overlay) !important;
+    border: 1px solid var(--lg-border) !important;
+    border-radius: 18px !important;
+    color: var(--lg-text) !important;
+    box-shadow: var(--lg-edge), var(--lg-shadow) !important;
+    -webkit-backdrop-filter: var(--lg-blur) !important;
+    backdrop-filter: var(--lg-blur) !important;
+}
+
+/* ---- Scrollbars */
+:root:root:root:root * { scrollbar-color: rgba(255, 255, 255, .3) transparent; }
