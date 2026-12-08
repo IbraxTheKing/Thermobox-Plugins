@@ -12,6 +12,7 @@ Le client lit `index.json` à
 | **Thermobox classique (JSF)** | La toute première interface de Thermobox, celle du client JSF : barre de menu en haut, cartes blanches, boutons bleus, grandes températures | Thème | Tous | `ui.theme` |
 | **Liquid Glass (premier site)** | Le tout premier site de Thermobox (septembre 2026, avant la 26.10) : dégradé bleu aux halos, barre de menu en verre flottante, cartes en verre, texte blanc, consignes en orange | Thème | Tous | `ui.theme` |
 | **Mode Pro ou Maison** | Choisir sur cet appareil le mode Pro ou Maison, quel que soit celui du serveur (suivre le serveur, toujours Maison, toujours Pro) | Personnalisation | Tous | `ui.mode`, `ui.panels` |
+| **Comparer des salles** | Jusqu'à 8 salles sur une même courbe (24 h, 7 jours, 30 jours, 1 an), leurs minimum, moyenne et maximum côte à côte ; « Comparer cette salle » sur la page d'une salle | Fonctionnalité | Tous | `server.read`, `ui.pages`, `ui.panels` |
 | **Onglets** | Plusieurs pages à la fois dans des onglets : Ctrl+clic ou clic du milieu, Ctrl+T, Ctrl+W, Ctrl+Tab, Ctrl+1…9, onglets à glisser, retrouvés au démarrage | Fonctionnalité | Tous | `ui.tabs`, `ui.panels` |
 | **Barre de menu** | La navigation dans une barre de menu en haut, sans logo, style épuré : cartes blanches, accent bleu, températures sobres | Thème | Tous | `ui.theme` |
 | **Couleurs sur mesure** | Toutes les couleurs à votre goût, en clair et en sombre (accentuation, fond, cartes, barres, textes, états des pièces), avec des palettes prêtes | Thème, Personnalisation | Tous | `ui.theme`, `ui.panels` |
@@ -22,6 +23,10 @@ Le client lit `index.json` à
 | **Yaru (Ubuntu)** | Accent orange, gris chauds de Yaru, police Ubuntu | Thème | Linux uniquement | `ui.theme` |
 | Thème Océan | Exemple de thème : des tons bleus | Thème | Tous | `ui.theme` |
 | Résumé des salles | Exemple : les salles trop chaudes dans l'Aperçu, une page des températures, une note par salle | Fonctionnalité | Tous | `server.read`, `ui.pages`, `ui.panels` |
+
+Chaque plugin a une bannière (`banner.jpg`, 1200 × 375 : une capture du plugin en marche), affichée en
+haut de sa carte. Les plugins de ce dépôt sont marqués **vérifiés** dans le client : auteur
+« ThermoBox », distribués par ce dépôt officiel (archive vérifiée contre son SHA-256).
 
 Un plugin réservé à un système (`"platforms"` dans `plugin.json`) est affiché « Windows
 uniquement », « macOS uniquement »… ; sur les autres systèmes il ne s'installe pas et ne démarre pas.
@@ -36,10 +41,10 @@ leur carte.
 
 ## Contenu
 
-- `plugins/<nom>/` : les sources de chaque plugin (`plugin.json`, `main.js`, `theme.css`, `icon.png`),
+- `plugins/<nom>/` : les sources de chaque plugin (`plugin.json`, `main.js`, `theme.css`, `icon.png`, `banner.jpg`),
   format décrit dans
   [docs/plugins.md](https://github.com/IbraxTheKing/Thermobox-Ng-Client/blob/dev/docs/plugins.md) du client.
-- `*.tbplugin`, `*.png` et `index.json` : générés, à ne pas modifier à la main.
+- `*.tbplugin`, `*.png`, `*-banner.jpg` et `index.json` : générés, à ne pas modifier à la main.
 
 Ajouter ou mettre à jour un plugin (depuis le dépôt du client) :
 

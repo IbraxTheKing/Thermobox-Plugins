@@ -1,12 +1,18 @@
 {
   "id": "ax.ibr.tabs",
   "name": "Onglets",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plusieurs pages ouvertes à la fois, dans des onglets comme un navigateur : Ctrl+clic ou clic du milieu pour ouvrir une salle dans un nouvel onglet, Ctrl+T, Ctrl+W, Ctrl+Tab, onglets à glisser pour les réordonner, retrouvés au prochain démarrage.",
   "author": "ThermoBox",
   "minClient": "26.12.3-beta.3",
   "main": "main.js",
   "icon": "icon.png",
-  "permissions": ["ui.tabs", "ui.panels"],
-  "categories": ["feature"]
+  "banner": "banner.jpg",
+  "permissions": [
+    "ui.tabs",
+    "ui.panels"
+  ],
+  "categories": [
+    "feature"
+  ]
 }
