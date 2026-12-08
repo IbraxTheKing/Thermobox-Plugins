@@ -7,20 +7,25 @@ Le client lit `index.json` à
 
 ## Les plugins
 
-| Plugin | Ce qu'il fait | Systèmes | Permissions |
-| --- | --- | --- | --- |
-| **Thermobox classique (JSF)** | La toute première interface de Thermobox, celle du client JSF : barre de menu en haut, cartes blanches, boutons bleus, grandes températures | Tous | `ui.theme` |
-| **Couleurs sur mesure** | Toutes les couleurs à votre goût, en clair et en sombre (accentuation, fond, cartes, barres, textes, états des pièces), avec des palettes prêtes | Tous | `ui.theme`, `ui.panels` |
-| **Vue simplifiée** | L'interface en plus simple : grand affichage, sans courbes, annonces ni décorations, pièces sans détails, navigation réduite ; chaque option se règle à part | Tous | `ui.theme`, `ui.panels` |
-| **Compact** | Marges, espacements et cartes resserrés | Tous | `ui.theme` |
-| **Windows 10** | Coins carrés, surfaces unies sans Mica, accent bleu Windows, liseré sur la page affichée | Windows uniquement | `ui.theme` |
-| **Graphite (macOS)** | L'accentuation Graphite de macOS : boutons, sélections et commandes en gris | macOS uniquement | `ui.theme` |
-| **Yaru (Ubuntu)** | Accent orange, gris chauds de Yaru, police Ubuntu | Linux uniquement | `ui.theme` |
-| Thème Océan | Exemple de thème : des tons bleus | Tous | `ui.theme` |
-| Résumé des salles | Exemple : les salles trop chaudes dans l'Aperçu, une page des températures, une note par salle | Tous | `server.read`, `ui.pages`, `ui.panels` |
+| Plugin | Ce qu'il fait | Catégories | Systèmes | Permissions |
+| --- | --- | --- | --- | --- |
+| **Thermobox classique (JSF)** | La toute première interface de Thermobox, celle du client JSF : barre de menu en haut, cartes blanches, boutons bleus, grandes températures | Thème | Tous | `ui.theme` |
+| **Barre de menu** | La navigation dans une barre de menu en haut, sans logo, style épuré : cartes blanches, accent bleu, températures sobres | Thème | Tous | `ui.theme` |
+| **Couleurs sur mesure** | Toutes les couleurs à votre goût, en clair et en sombre (accentuation, fond, cartes, barres, textes, états des pièces), avec des palettes prêtes | Thème, Personnalisation | Tous | `ui.theme`, `ui.panels` |
+| **Vue simplifiée** | L'interface en plus simple : grand affichage, sans courbes, annonces ni décorations, pièces sans détails, navigation réduite ; chaque option se règle à part | Personnalisation, Accessibilité | Tous | `ui.theme`, `ui.panels` |
+| **Compact** | Marges, espacements et cartes resserrés | Thème | Tous | `ui.theme` |
+| **Windows 10** | Coins carrés, surfaces unies sans Mica, accent bleu Windows, liseré sur la page affichée | Thème | Windows uniquement | `ui.theme` |
+| **Graphite (macOS)** | L'accentuation Graphite de macOS : boutons, sélections et commandes en gris | Thème | macOS uniquement | `ui.theme` |
+| **Yaru (Ubuntu)** | Accent orange, gris chauds de Yaru, police Ubuntu | Thème | Linux uniquement | `ui.theme` |
+| Thème Océan | Exemple de thème : des tons bleus | Thème | Tous | `ui.theme` |
+| Résumé des salles | Exemple : les salles trop chaudes dans l'Aperçu, une page des températures, une note par salle | Fonctionnalité | Tous | `server.read`, `ui.pages`, `ui.panels` |
 
 Un plugin réservé à un système (`"platforms"` dans `plugin.json`) est affiché « Windows
 uniquement », « macOS uniquement »… ; sur les autres systèmes il ne s'installe pas et ne démarre pas.
+
+Le client filtre la liste par catégorie (`"categories"` dans `plugin.json` : `theme`, `feature`,
+`customization`, `accessibility`), par mots et par système. Les plugins demandent au moins le client
+26.12.3-beta.1 (premier avec les plugins), ceux réservés à un système 26.12.3-beta.2.
 
 Les réglages de « Couleurs sur mesure » et « Vue simplifiée » sont dans Plugins › Installés, sous
 leur carte.

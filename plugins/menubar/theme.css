@@ -1,0 +1,222 @@
+/*
+ * Barre de menu : la navigation dans une barre en haut de la fenêtre, sans logo, fond gris clair,
+ * cartes blanches à coins de 4 px, accent bleu, températures dans la couleur des titres.
+ * Windows, macOS et Linux.
+ *
+ * Un seul fichier (thème, permission ui.theme) : pas d'url() vers Internet, pas d'@import.
+ */
+
+:root, :root[data-theme="dark"] {
+    color-scheme: light;
+    --mb-primary: #2196f3;
+    --mb-primary-dark: #1976d2;
+    --mb-text: #495057;
+    --mb-title: #1f2937;
+    --mb-muted: #6b7280;
+    --mb-bg: #f4f5f7;
+    --mb-card: #ffffff;
+    --mb-line: #dee2e6;
+    --mb-hover: #e9ecef;
+    --mb-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    --mb-setpoint: #2e86ab;
+    --mb-bar: 56px;
+
+    --md-primary: var(--mb-primary) !important;
+    --md-on-primary: #ffffff !important;
+    --md-primary-container: #e3f2fd !important;
+    --md-on-primary-container: #0d47a1 !important;
+    --md-secondary-container: var(--mb-hover) !important;
+    --md-on-secondary-container: var(--mb-text) !important;
+    --md-surface: var(--mb-bg) !important;
+    --md-surface-container-lowest: #ffffff !important;
+    --md-surface-container-low: #f8f9fa !important;
+    --md-surface-container: #f8f9fa !important;
+    --md-surface-container-high: #e9ecef !important;
+    --md-surface-container-highest: #dee2e6 !important;
+    --md-on-surface: var(--mb-text) !important;
+    --md-on-surface-variant: var(--mb-muted) !important;
+    --md-outline: #ced4da !important;
+    --md-outline-variant: var(--mb-line) !important;
+    --tb-background: var(--mb-bg) !important;
+    --tb-tint-base: var(--mb-bg) !important;
+    --tb-tint-page: var(--mb-bg) !important;
+    --tb-bg: var(--mb-bg) !important;
+    --tb-glass: var(--mb-card) !important;
+    --tb-glass-hover: var(--mb-card) !important;
+    --tb-glass-solid: var(--mb-card) !important;
+    --tb-glass-line: var(--mb-line) !important;
+    --tb-glass-shadow: var(--mb-shadow) !important;
+    --tb-glass-shadow-hover: 0 3px 3px -2px rgba(0, 0, 0, .2), 0 3px 4px 0 rgba(0, 0, 0, .14), 0 1px 8px 0 rgba(0, 0, 0, .12) !important;
+    --tb-field: #ffffff !important;
+    --tb-field-hover: #ffffff !important;
+    --tb-field-line: #ced4da !important;
+    --tb-tile: var(--mb-card) !important;
+    --tb-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    --tb-font-figures: var(--tb-font) !important;
+    --tb-figure-weight: 600 !important;
+    --tb-title-weight: 600 !important;
+    --tb-shape-xs: 3px !important;
+    --tb-shape-sm: 4px !important;
+    --tb-shape-md: 4px !important;
+    --tb-shape-lg: 4px !important;
+    --tb-shape-xl: 6px !important;
+    --tb-shape-xxl: 6px !important;
+    --tb-raised-1: var(--mb-shadow) !important;
+    --tb-raised-2: var(--mb-shadow) !important;
+    /* The surfaces of each system, as one */
+    --lx-window: var(--mb-bg) !important;
+    --lx-view: var(--mb-bg) !important;
+    --lx-header: #ffffff !important;
+    --lx-sidebar: #ffffff !important;
+    --lx-card: var(--mb-card) !important;
+    --lx-dialog: #ffffff !important;
+    --lx-popover: #ffffff !important;
+    --lx-fg: var(--mb-text) !important;
+    --lx-dim: var(--mb-muted) !important;
+    --lx-card-shadow: var(--mb-shadow) !important;
+    --mac-content: var(--mb-bg) !important;
+    --mac-box: var(--mb-card) !important;
+    --mac-sidebar-paint: #ffffff !important;
+    --mac-paint: var(--mb-bg) !important;
+    --mac-label: var(--mb-text) !important;
+    --mac-secondary: var(--mb-muted) !important;
+    --wf-layer: var(--mb-card) !important;
+    --wf-text-secondary: var(--mb-muted) !important;
+}
+
+:root:root:root:root body, :root:root:root:root body.tb-app { background: var(--mb-bg) !important; color: var(--mb-text); font-family: var(--tb-font); }
+:root:root:root:root .tb-background-page, :root:root:root:root .tb-season { display: none !important; }
+
+/* A window wide enough (above 840 px): the menu bar on top. Narrower, the navigation bar of the
+   client stays at the bottom, in the colours of the theme. */
+@media (min-width: 841px) {
+    /* The page under a menu bar, not beside a side bar */
+    :root, :root[data-theme="dark"] { --tb-rail: 0px !important; --wf-pane: 0px !important; }
+
+    /* ---- The menu bar: the pages, the account at the end */
+    :root:root:root:root body .tb-rail {
+        position: fixed !important;
+        inset: var(--tb-chrome-top, 0px) 0 auto 0 !important;
+        z-index: 60 !important;
+        width: auto !important;
+        height: var(--mb-bar) !important;
+        margin: 0 !important;
+        padding: 0 16px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 6px !important;
+        border: 0 !important;
+        border-bottom: 1px solid var(--mb-line) !important;
+        border-radius: 0 !important;
+        background: #ffffff !important;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, .06) !important;
+        transform: none !important;
+        visibility: visible !important;
+        -webkit-backdrop-filter: none !important;
+        backdrop-filter: none !important;
+    }
+    /* No brand: the pages first */
+    :root:root:root:root body .tb-rail-brand { display: none !important; }
+    :root:root:root:root body :is(.tb-rail-fold, .tb-lens) { display: none !important; }
+    :root:root:root:root body .tb-dests::before { content: none !important; display: none !important; }
+    :root:root:root:root body .tb-dests { flex-direction: row !important; align-items: center !important; gap: 2px !important; padding: 0 !important; }
+    :root:root:root:root body .tb-dest, :root:root:root:root[data-style="panel"] body .tb-dest {
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 8px !important;
+        width: auto !important;
+        height: 40px !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 12px !important;
+        border-radius: 4px !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        color: var(--mb-text) !important;
+        font-size: 14px !important;
+        font-weight: 400 !important;
+    }
+    :root:root:root:root body .tb-dest::before { display: none !important; }
+    :root:root:root:root body .tb-dest:hover { background: var(--mb-hover) !important; }
+    :root:root:root:root body .tb-dest.tb-dest-on { background: var(--mb-hover) !important; color: var(--mb-title) !important; font-weight: 600 !important; }
+    :root:root:root:root body .tb-dest-icon { width: auto !important; height: auto !important; background: none !important; box-shadow: none !important; color: inherit !important; }
+    :root:root:root:root body .tb-dest-icon .pi { font-size: 14px !important; }
+    :root:root:root:root body .tb-dest-label { display: inline !important; font-size: 14px !important; }
+    :root:root:root:root body .tb-dest-more { display: none !important; }
+    :root:root:root:root body .tb-rail-end {
+        flex-direction: row !important;
+        align-items: center !important;
+        margin: 0 0 0 auto !important;
+        padding: 0 !important;
+        gap: 6px !important;
+        border: 0 !important;
+    }
+    :root:root:root:root body .tb-rail-actions { display: flex !important; flex-direction: row !important; gap: 4px !important; }
+    :root:root:root:root body .tb-rail-action-label { display: none !important; }
+    :root:root:root:root body .tb-rail-account { width: auto !important; min-height: 0 !important; height: 40px !important; padding: 0 10px !important; gap: 8px !important; border-radius: 4px !important; border: 1px solid var(--mb-line) !important; background: #fff !important; }
+    :root:root:root:root body .tb-rail-account small, :root:root:root:root body .tb-rail-account-arrow { display: none !important; }
+    :root:root:root:root body .tb-rail-account-text { display: inline !important; }
+    :root:root:root:root body .tb-rail-account strong { font-size: 14px !important; font-weight: 600 !important; color: var(--mb-primary) !important; }
+    :root:root:root:root body .tb-rail-account .tb-avatar { width: 24px !important; height: 24px !important; font-size: 11px !important; }
+    :root:root:root:root body .tb-accounts-menu { top: calc(100% + 6px) !important; bottom: auto !important; right: 0 !important; left: auto !important; width: 300px !important; }
+
+    /* The page below the bar, centred as tb-main (1200 px) */
+    :root:root:root:root body.tb-app .tb-main {
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        padding: calc(var(--mb-bar) + 24px) 16px 48px !important;
+    }
+
+    /* The bars of each system: no side pane, nothing to fold */
+    :root:root:root:root :is(.tb-hb-pane, .tb-hb-sidebar-toggle, .tb-mac-sidebar-toggle, .tb-wf-pane-toggle, .tb-titlebar-pane) { display: none !important; }
+    :root:root:root:root body .tb-headerbar, :root:root:root:root body .tb-mac-toolbar { left: 0 !important; background: #ffffff !important; }
+}
+
+/* Narrow: the bottom bar, white as the menu bar */
+@media (max-width: 840px) {
+    :root:root:root:root body .tb-rail { background: #ffffff !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+    :root:root:root:root body .tb-dest.tb-dest-on .tb-dest-icon { background: #e3f2fd !important; color: var(--mb-primary) !important; }
+}
+
+/* ---- Cards and the big temperatures */
+:root:root:root:root body :is(.tb-card, .tb-panel, .tb-room-tile, .tb-cell, .tb-pref-group) {
+    border: 0 !important;
+    border-radius: 4px !important;
+    background: var(--mb-card) !important;
+    box-shadow: var(--mb-shadow) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+}
+:root:root:root:root body .tb-room-tile { color: var(--mb-title) !important; }
+:root:root:root:root body :is(.tb-room-tile-t, .tb-cell .tb-figures, .tb-temp-hero, .tb-drill-temp) { color: var(--mb-title) !important; font-weight: 600 !important; }
+:root:root:root:root body :is(.tb-temp-setpoint, .tb-setpoint-value) { color: var(--mb-setpoint) !important; }
+:root:root:root:root body :is(h1, h2, .tb-page-head h1) { color: var(--mb-title) !important; font-weight: 700 !important; letter-spacing: 0 !important; }
+:root:root:root:root body .tb-page-head h1 { font-size: 1.6rem !important; }
+
+/* ---- Buttons, fields */
+:root:root:root:root body .tb-btn {
+    border-radius: 4px !important;
+    background: var(--mb-primary) !important;
+    border: 1px solid var(--mb-primary) !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    font-weight: 400 !important;
+}
+:root:root:root:root body .tb-btn:hover { background: var(--mb-primary-dark) !important; border-color: var(--mb-primary-dark) !important; }
+:root:root:root:root body .tb-btn:is(.tb-flat, .tb-text-btn) { background: transparent !important; border-color: transparent !important; color: var(--mb-primary) !important; }
+:root:root:root:root body .tb-btn:is(.tb-flat, .tb-text-btn):hover { background: rgba(33, 150, 243, .04) !important; }
+:root:root:root:root body .tb-btn.tb-tonal { background: #ffffff !important; color: var(--mb-primary) !important; border-color: var(--mb-primary) !important; }
+:root:root:root:root body :is(.tb-input, .tb-select, textarea.tb-input) {
+    border: 1px solid #ced4da !important;
+    border-radius: 4px !important;
+    background: #ffffff !important;
+    color: var(--mb-text) !important;
+    box-shadow: none !important;
+}
+:root:root:root:root body :is(.tb-input, .tb-select):focus { border-color: var(--mb-primary) !important; box-shadow: 0 0 0 .2rem #a6d5fa !important; outline: 0 !important; }
+:root:root:root:root body .tb-segmented { border-radius: 4px !important; background: #ffffff !important; border: 1px solid #ced4da !important; box-shadow: none !important; }
+:root:root:root:root body .tb-segmented > button { border-radius: 0 !important; color: var(--mb-text) !important; }
+:root:root:root:root body .tb-segmented > button.tb-seg-on { background: var(--mb-primary) !important; color: #ffffff !important; }
+:root:root:root:root body .tb-tag { border-radius: 4px !important; font-weight: 700 !important; font-size: .75rem !important; }
+:root:root:root:root body a:not(.tb-btn):not(.tb-dest) { color: var(--mb-primary); }
