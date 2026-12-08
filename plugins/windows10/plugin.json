@@ -1,13 +1,14 @@
 {
   "id": "ax.ibr.windows10",
   "name": "Windows 10",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "L'application comme sous Windows 10 : coins carrés, surfaces unies sans Mica, accent bleu Windows, navigation à liseré. Fait pour Windows uniquement.",
   "author": "ThermoBox",
   "minClient": "26.12.3-beta.2",
   "main": "main.js",
   "theme": "theme.css",
   "icon": "icon.png",
+  "banner": "banner.jpg",
   "permissions": [
     "ui.theme"
   ],

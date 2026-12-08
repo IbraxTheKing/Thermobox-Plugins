@@ -1,13 +1,14 @@
 {
   "id": "ax.ibr.compact",
   "name": "Compact",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plus d'informations à l'écran : marges, espacements et cartes resserrés, pour les petits écrans ou ceux qui suivent beaucoup de pièces.",
   "author": "ThermoBox",
   "minClient": "26.12.3-beta.1",
   "main": "main.js",
   "theme": "theme.css",
   "icon": "icon.png",
+  "banner": "banner.jpg",
   "permissions": [
     "ui.theme"
   ]

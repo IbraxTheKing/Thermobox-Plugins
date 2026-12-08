@@ -1,12 +1,18 @@
 {
   "id": "ax.ibr.mode",
   "name": "Mode Pro ou Maison",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Choisissez sur cet appareil le mode Pro ou le mode Maison, quel que soit celui que l'administrateur a choisi pour le serveur. Les autres appareils et les autres utilisateurs ne changent pas.",
   "author": "ThermoBox",
   "minClient": "26.12.3-beta.3",
   "main": "main.js",
   "icon": "icon.png",
-  "permissions": ["ui.mode", "ui.panels"],
-  "categories": ["customization"]
+  "banner": "banner.jpg",
+  "permissions": [
+    "ui.mode",
+    "ui.panels"
+  ],
+  "categories": [
+    "customization"
+  ]
 }

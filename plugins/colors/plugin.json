@@ -1,12 +1,13 @@
 {
   "id": "ax.ibr.colors",
   "name": "Couleurs sur mesure",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Toutes les couleurs de l'application à votre goût, en clair et en sombre : accentuation, fond, cartes, barres, textes et états des pièces. Des palettes prêtes à l'emploi pour commencer.",
   "author": "ThermoBox",
   "minClient": "26.12.3-beta.1",
   "main": "main.js",
   "icon": "icon.png",
+  "banner": "banner.jpg",
   "permissions": [
     "ui.theme",
     "ui.panels"
