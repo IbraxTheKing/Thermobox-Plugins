@@ -39,6 +39,18 @@ ou Maison » et « Onglets » 26.12.3-beta.3 (permissions `ui.mode` et `ui.tabs`
 Les réglages de « Couleurs sur mesure », « Vue simplifiée », « Mode Pro ou Maison » et « Onglets » sont dans Plugins › Installés, sous
 leur carte.
 
+## Plugins serveur
+
+Des plugins qui tournent **dans le serveur ThermoBox** (27.1 et suivants), installés par son administrateur
+(Serveur › Plugins dans le client) : voir le wiki du serveur, « Plugins serveur » et « Écrire un plugin serveur ».
+
+| Plugin | Ce qu'il fait | Permissions | Sites |
+| --- | --- | --- | --- |
+| **Météo** (`ax.ibr.weather-1.0.0.tbsplugin`) | Relève la météo du site chez Open-Meteo (sans clé) toutes les 30 minutes et la garde heure par heure dans sa table ; dans les clients qui acceptent les plugins du serveur : la météo dans l'Aperçu, dehors / dedans / l'écart sur chaque salle, une page de courbes (24 h à 1 an). Sa partie client est universelle : client Angular **et** client natif | `climate.read`, `rooms.read`, `storage`, `network`, `tasks`, `routes`, `client` | `api.open-meteo.com` |
+
+Sources dans `server/<nom>/` (`plugin.json`, `server.js`, `client/`). L'archive :
+`cd server/weather && zip -r -X ../../ax.ibr.weather-1.0.0.tbsplugin plugin.json server.js client`.
+
 ## Contenu
 
 - `plugins/<nom>/` : les sources de chaque plugin (`plugin.json`, `main.js`, `theme.css`, `icon.png`, `banner.jpg`),
