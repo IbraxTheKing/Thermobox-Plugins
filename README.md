@@ -46,10 +46,10 @@ Des plugins qui tournent **dans le serveur ThermoBox** (27.1 et suivants), insta
 
 | Plugin | Ce qu'il fait | Permissions | Sites |
 | --- | --- | --- | --- |
-| **Météo** (`ax.ibr.weather-1.0.0.tbsplugin`) | Relève la météo du site chez Open-Meteo (sans clé) toutes les 30 minutes et la garde heure par heure dans sa table ; dans les clients qui acceptent les plugins du serveur : la météo dans l'Aperçu, dehors / dedans / l'écart sur chaque salle, une page de courbes (24 h à 1 an). Sa partie client est universelle : client Angular **et** client natif | `climate.read`, `rooms.read`, `storage`, `network`, `tasks`, `routes`, `client` | `api.open-meteo.com` |
+| **Météo** (`ax.ibr.weather-1.0.1.tbsplugin`) | Relève la météo du site chez Open-Meteo (sans clé) toutes les 30 minutes et la garde heure par heure dans sa table ; dans les clients qui acceptent les plugins du serveur : la météo dans l'Aperçu, dehors / dedans / l'écart sur chaque salle, une page de courbes (24 h à 1 an). Sa partie client est universelle : client Angular **et** client natif | `climate.read`, `rooms.read`, `storage`, `network`, `tasks`, `routes`, `client` | `api.open-meteo.com` |
 
 Sources dans `server/<nom>/` (`plugin.json`, `server.js`, `client/`). L'archive :
-`cd server/weather && zip -r -X ../../ax.ibr.weather-1.0.0.tbsplugin plugin.json server.js client`.
+`cd server/weather && zip -r -X ../../ax.ibr.weather-1.0.1.tbsplugin plugin.json server.js client`.
 
 ## Contenu
 
