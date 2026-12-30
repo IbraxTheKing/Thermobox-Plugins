@@ -34,7 +34,7 @@ uniquement », « macOS uniquement »… ; sur les autres systèmes il ne s'inst
 Le client filtre la liste par catégorie (`"categories"` dans `plugin.json` : `theme`, `feature`,
 `customization`, `accessibility`), par mots et par système. Les plugins demandent au moins le client
 26.12.3-beta.1 (premier avec les plugins), ceux réservés à un système 26.12.3-beta.2, « Mode Pro
-ou Maison » et « Onglets » 26.12.3-beta.3 (permissions `ui.mode` et `ui.tabs`), ceux sans code la 27.1.
+ou Maison » et « Onglets » 26.12.3-beta.3 (permissions `ui.mode` et `ui.tabs`), ceux sans code la 27.1.1.
 
 Un plugin **sans code** (`view.json` au lieu de `main.js`) tourne dans le client Angular et dans le client
 natif, qui n'exécute aucun JavaScript ; `index.json` le dit (`"clients": ["angular", "native"]`).
