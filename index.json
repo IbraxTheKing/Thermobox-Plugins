@@ -18,6 +18,9 @@
         "theme",
         "customization"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.colors-1.0.2.tbplugin",
       "sha256": "022a5ce9c8337b21f6cd366d473a18d59827e6dbfe72792a599aa3929c4547e8"
     },
@@ -33,18 +36,21 @@
       "permissions": [
         "ui.theme"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compact-1.0.2.tbplugin",
       "sha256": "a40ef841f2c711ed42ce21c99cc1c84d1c13f5c0f38b4710dc33564e56b66712"
     },
     {
       "id": "ax.ibr.compare",
       "name": "Comparer des salles",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "Plusieurs salles sur une même courbe, sur 24 h, 7 jours, 30 jours ou un an : jusqu'à 8 salles, leur minimum, leur moyenne et leur maximum côte à côte. Un bouton « Comparer cette salle » sur la page de chaque salle.",
       "author": "ThermoBox",
-      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-1.0.0.png",
-      "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-1.0.0-banner.jpg",
-      "minClient": "26.12.3-beta.1",
+      "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-2.0.0.png",
+      "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-2.0.0-banner.jpg",
+      "minClient": "27.1.0-nightly.1",
       "permissions": [
         "server.read",
         "ui.pages",
@@ -53,8 +59,12 @@
       "categories": [
         "feature"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-1.0.0.tbplugin",
-      "sha256": "c709418c3ac66ee02e0531a817a7456d595205d83fb09045c9aa3d13202160d5"
+      "clients": [
+        "angular",
+        "native"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-2.0.0.tbplugin",
+      "sha256": "bf574eead31ccbb8cb1557778f59833b21e480779fa1180b877378121d35ac62"
     },
     {
       "id": "ax.ibr.graphite",
@@ -71,6 +81,9 @@
       "platforms": [
         "macos"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.graphite-1.0.2.tbplugin",
       "sha256": "9e861350da42c4e1d6c954453b4e773b27cf8c2cf57c83979e189c1bc7114acb"
     },
@@ -85,6 +98,9 @@
       "minClient": "26.12.3-beta.1",
       "permissions": [
         "ui.theme"
+      ],
+      "clients": [
+        "angular"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.jsf-classic-1.0.2.tbplugin",
       "sha256": "1faec6c1f379e7f1a792f034142c9dfc0db2350e5814a3e1ce2a6291eb53d6b0"
@@ -104,6 +120,9 @@
       "categories": [
         "theme"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.liquid-glass-1.0.1.tbplugin",
       "sha256": "4d41340a4f8955b11c142da2f6d1ee54b88c3fc1908422b49845d0d0ef24f3b0"
     },
@@ -121,6 +140,9 @@
       ],
       "categories": [
         "theme"
+      ],
+      "clients": [
+        "angular"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.menubar-1.0.1.tbplugin",
       "sha256": "b9f12dd48fd507062fe4b914f729e21ac1fe73dbaf706a1707ff254d3d01d3d8"
@@ -141,6 +163,9 @@
       "categories": [
         "customization"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.mode-1.0.1.tbplugin",
       "sha256": "de5c541f2695719193bc65810baf5b288c58ee2956e6d39199b3f8dc68086f0b"
     },
@@ -153,6 +178,9 @@
       "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.ocean-theme-1.0.1-banner.jpg",
       "permissions": [
         "ui.theme"
+      ],
+      "clients": [
+        "angular"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.ocean-theme-1.0.1.tbplugin",
       "sha256": "666e3efe92829bea305e8f1440b5516db1431fad38dfb13d514971e6863a6f69"
@@ -174,24 +202,31 @@
         "customization",
         "accessibility"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.simple-view-1.0.2.tbplugin",
       "sha256": "d489d723ab89afbd33cbbc36036b94a9320bb14e38aafd588dda66c714a3a7c6"
     },
     {
       "id": "ax.ibr.example.summary",
       "name": "Résumé des salles",
-      "version": "1.0.1",
-      "description": "Exemple : les salles trop chaudes en tête de l'Aperçu, une page de toutes les températures, une note par salle.",
+      "version": "2.0.0",
+      "description": "Exemple sans code : les salles trop chaudes en tête de l'Aperçu, une page de toutes les températures, une note par salle.",
       "author": "ThermoBox",
-      "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-1.0.1-banner.jpg",
-      "minClient": "26.12.0",
+      "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-2.0.0-banner.jpg",
+      "minClient": "27.1.0-nightly.1",
       "permissions": [
         "server.read",
         "ui.pages",
         "ui.panels"
       ],
-      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-1.0.1.tbplugin",
-      "sha256": "ee89f05cadaf25f5797059d423c876489778a85476b8e40a88dc97c9af3668f2"
+      "clients": [
+        "angular",
+        "native"
+      ],
+      "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-2.0.0.tbplugin",
+      "sha256": "c0b8380ef6f3188f1e2dbe640392a79d907f62ab4f69915e047582e1fcc04f73"
     },
     {
       "id": "ax.ibr.tabs",
@@ -208,6 +243,9 @@
       ],
       "categories": [
         "feature"
+      ],
+      "clients": [
+        "angular"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.tabs-1.0.1.tbplugin",
       "sha256": "033e58e8fe91267e7ba7e7563cedbf6f4e62563c632b4358b2a7c1dd5e93cda5"
@@ -227,6 +265,9 @@
       "platforms": [
         "windows"
       ],
+      "clients": [
+        "angular"
+      ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.windows10-1.0.2.tbplugin",
       "sha256": "3de0b32031f3a4dcea74d627d170c72b7ec7097b6061359b0bef47b2d51e84c2"
     },
@@ -244,6 +285,9 @@
       ],
       "platforms": [
         "linux"
+      ],
+      "clients": [
+        "angular"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.yaru-1.0.2.tbplugin",
       "sha256": "9cc04b86e79f6e8302767700372286257d18133cd355340996f2b5a0e8cbc973"
