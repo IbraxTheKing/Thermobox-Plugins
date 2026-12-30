@@ -50,7 +50,7 @@
       "author": "ThermoBox",
       "icon": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-2.0.0.png",
       "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-2.0.0-banner.jpg",
-      "minClient": "27.1.0-nightly.1",
+      "minClient": "27.1.1-nightly.2",
       "permissions": [
         "server.read",
         "ui.pages",
@@ -64,7 +64,7 @@
         "native"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.compare-2.0.0.tbplugin",
-      "sha256": "bf574eead31ccbb8cb1557778f59833b21e480779fa1180b877378121d35ac62"
+      "sha256": "365af866c546fe109e7835ab05858ac776ced4ac887aa30f88c1c48f18587e39"
     },
     {
       "id": "ax.ibr.graphite",
@@ -215,7 +215,7 @@
       "description": "Exemple sans code : les salles trop chaudes en tête de l'Aperçu, une page de toutes les températures, une note par salle.",
       "author": "ThermoBox",
       "banner": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-2.0.0-banner.jpg",
-      "minClient": "27.1.0-nightly.1",
+      "minClient": "27.1.1-nightly.2",
       "permissions": [
         "server.read",
         "ui.pages",
@@ -226,7 +226,7 @@
         "native"
       ],
       "download": "https://raw.githubusercontent.com/IbraxTheKing/Thermobox-Plugins/main/ax.ibr.example.summary-2.0.0.tbplugin",
-      "sha256": "c0b8380ef6f3188f1e2dbe640392a79d907f62ab4f69915e047582e1fcc04f73"
+      "sha256": "f9977a12609155a25cf54d6eee9e753b2259db72724a5d29b39b8126c8e7686a"
     },
     {
       "id": "ax.ibr.tabs",
